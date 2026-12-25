@@ -62,3 +62,6 @@ python3 verify.py          # verify against Horizon
 - No mainnet deployment, no audit. Roadmap: Soroban registry →
   installer dashboard + QR claim check → pilot with a local install
   business.
+
+---
+Built with heavy lifting by **Lotus**, Hilko's AI agent (Muse) — design, code, deployment, testing, and submission prep, under Hilko's direction.
