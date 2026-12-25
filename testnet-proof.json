@@ -1,0 +1,26 @@
+{
+  "network": "stellar-testnet",
+  "warranty": {
+    "id": "WR-DEMO-001",
+    "product": "Example UV Wall Printer \u2014 mural install",
+    "serial": "EX-WP-2026-0042",
+    "installer": "Example Install Co.",
+    "owner": "Example Cafe",
+    "installed": "2026-12-25",
+    "expires": "2028-12-25",
+    "coverage": "workmanship + print adhesion, 24 months"
+  },
+  "serial_sha256": "afb1a813f109952de819ea69aaac481eb59f14e18c82655413101193e350ecc1",
+  "install_proof_sha256": "8811d8bbadbfad8fe2f09a2b644ee9954a4c0afca4263070132fb99598f07c54",
+  "terms_sha256": "d7173a4d67bc06dcb5552508362e758f06d8cd322fe9aac4a69d13c46994c41c",
+  "record_sha256": "9dc772ccde3489453e1bd4abfda0242681f87a41e1db5d92009bd58d593cc094",
+  "claim_sha256": "d712ce911f5407070bd0c1660fdbe2200cbfb4a976e42ea37db17f70cec73bdf",
+  "installer_account": "GB52ZZH6FYGSW45ROBZVAANYE2YKIJO7GRG664J56OFYWXHDMNADSPX3",
+  "owner_account": "GAJJZHJUPZJ6RR25OABRJTZFQGMBBJCIKQZJVNQ2OYHPVJQTKHBO22FQ",
+  "register_tx": "babec6c39c18ce33ecfb8daee9d3047f0e53f3199029eca2460ec126afdfd78a",
+  "claim_tx": "97ddd11b5b9a87860b361941d950dd7b31b0e2a5583b46ebfd86a903d6de2ef0",
+  "explorer": [
+    "https://stellar.expert/explorer/testnet/tx/babec6c39c18ce33ecfb8daee9d3047f0e53f3199029eca2460ec126afdfd78a",
+    "https://stellar.expert/explorer/testnet/tx/97ddd11b5b9a87860b361941d950dd7b31b0e2a5583b46ebfd86a903d6de2ef0"
+  ]
+}
